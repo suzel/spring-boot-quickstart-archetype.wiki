@@ -1,5 +1,3 @@
-# Testing
-
 - http://www.petrikainulainen.net/spring-mvc-test-tutorial
 - https://spring.io/blog/2015/05/05/springone2gx-2014-replay-performance-testing-crash-course
 - http://www.petrikainulainen.net/writing-clean-tests
