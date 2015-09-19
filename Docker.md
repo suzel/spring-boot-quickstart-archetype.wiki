@@ -1,0 +1,15 @@
+- http://www.kennybastani.com/2015/07/spring-cloud-docker-microservices.html
+- https://github.com/making/spring-boot-docker-blank
+- http://blog.arungupta.me/javaee-docker-maven-plugin/
+- http://www.radcortez.com/codenvy-setup-to-demo-applications-using-docker-java-ee-7-with-angular/
+- http://www.radcortez.com/distribute-your-applications-with-docker-images/
+- http://spring.io/guides/gs/spring-boot-docker/
+- https://www.voxxed.com/blog/2015/05/docker-for-total-newbies-part-2-distribute-your-applications-with-docker-images/
+- http://www.radcortez.com/distribute-your-applications-with-docker-images/
+- http://drissamri.be/blog/continuous-delivery/introducing-docker-java-developer/
+- https://www.jiwhiz.com/blogs/Spring_Boot_Docker_MySQL_Demo
+- http://callistaenterprise.se/blogg/teknik/2015/06/08/building-microservices-part-4-dockerize-your-microservices/
+- http://www.slideshare.net/chris.e.richardson/developing-and-deploying-spring-boot-applications-with-docker-oakjug
+- http://blog.adaofeliz.com/2014/11/21/first-look-spring-boot-and-docker/
+- http://www.kennybastani.com/2015/07/spring-cloud-docker-microservices.html
+- http://www.slideshare.net/chris.e.richardson/developing-and-deploying-spring-boot-applications-with-docker-oakjug
