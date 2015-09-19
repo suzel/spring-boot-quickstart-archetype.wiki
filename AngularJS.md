@@ -1,4 +1,4 @@
-## Articles
+### Articles
 
 - http://www.radcortez.com/java-ee-7-with-angular-js-part-1/
 - http://www.radcortez.com/java-ee-7-with-angular-js-crud-rest-validations-part-2/
