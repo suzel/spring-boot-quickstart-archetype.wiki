@@ -24,7 +24,7 @@
 - http://presos.dsyer.com/decks/spring-security-angular.html
 - http://simbyone.com/drag-and-drop-newsletter-builder-using-jquery/
 
-# Sample Projects
+### Sample Projects
 
 - https://github.com/mwarman/skeleton-ui-ng-coffee
 - https://github.com/metaware/angular-invoicing
@@ -38,7 +38,7 @@
 - https://github.com/johnpapa/pluralsight-gulp
 - https://github.com/yeoman/generator-angular
 
-# Videos
+### Videos
 
 - https://www.youtube.com/watch?v=IeGv_hz2H5U&list=PLGDwUiT1wr696cif6lV8V4-HKGbDzR7iZ
 - https://www.youtube.com/playlist?list=PLGDwUiT1wr696cif6lV8V4-HKGbDzR7iZ
