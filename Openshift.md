@@ -1,0 +1,1 @@
+- http://tombuyse.com/how-to-deploy-a-spring-boot-application-to-openshift/
